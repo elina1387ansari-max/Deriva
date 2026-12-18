@@ -1,0 +1,264 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: #f5f4fb;
+    color: #24213b;
+    min-height: 100vh;
+}
+
+header {
+    height: 75px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.04);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #6652d9;
+    direction: ltr;
+}
+
+.logo span {
+    color: #f09b73;
+}
+
+.header-text {
+    color: #77738b;
+    font-size: 14px;
+}
+
+main {
+    width: 90%;
+    max-width: 760px;
+    margin: 65px auto;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e9e5ff;
+    color: #6652d9;
+    padding: 7px 16px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    direction: ltr;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin: 20px 0 12px;
+}
+
+.hero p {
+    color: #817d94;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.calculator {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(60,40,120,0.06);
+}
+
+.calculator label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 18px;
+    border: 2px solid #e8e5f1;
+    border-radius: 12px;
+    font-size: 17px;
+    outline: none;
+    direction: ltr;
+    text-align: left;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #7661e8;
+    box-shadow: 0 0 0 4px #7661e81a;
+}
+
+.hint {
+    font-size: 12px;
+    color: #9994aa;
+    margin-top: 10px;
+    direction: ltr;
+    text-align: left;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+button {
+    border: none;
+    padding: 14px 22px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#solveButton {
+    flex: 1;
+    background: #6652d9;
+    color: white;
+}
+
+#solveButton:hover {
+    background: #5140bc;
+    transform: translateY(-2px);
+}
+
+#solveButton:disabled {
+    opacity: 0.6;
+    cursor: wait;
+    transform: none;
+}
+
+.clear-button {
+    background: #f0eef6;
+    color: #6d6785;
+}
+
+.clear-button:hover {
+    background: #e4e0ef;
+}
+
+.error {
+    color: #d94343;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.result {
+    margin-top: 35px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(60,40,120,0.06);
+}
+
+.result h2 {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.result-card {
+    background: #f7f6fc;
+    padding: 20px;
+    border-radius: 13px;
+    margin-bottom: 15px;
+}
+
+.answer-card {
+    background: #eeebff;
+    border: 1px solid #dcd5ff;
+}
+
+.result-label {
+    color: #858096;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.math {
+    direction: ltr;
+    text-align: center;
+    font-size: 24px;
+    overflow-x: auto;
+    padding: 10px 0;
+}
+
+.steps-title {
+    margin-top: 30px;
+}
+
+.step {
+    border-right: 4px solid #7661e8;
+    background: #f8f7fc;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.step h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #6652d9;
+}
+
+.step p {
+    color: #77738b;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.step-math {
+    direction: ltr;
+    text-align: center;
+    font-size: 19px;
+    overflow-x: auto;
+    padding: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa5b7;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 35px auto;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .calculator,
+    .result {
+        padding: 20px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .math {
+        font-size: 19px;
+    }
+}

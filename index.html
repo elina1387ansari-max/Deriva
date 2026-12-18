@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Deriva | حل هوشمند مشتق</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['\\(', '\\)']],
+                displayMath: [['\\[', '\\]']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+
+    <script
+        defer
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Deriva<span>.</span></div>
+        <div class="header-text">دستیار هوشمند ریاضی</div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="tag">DERIVATIVE CALCULATOR</div>
+
+            <h1>مشتق رو آسون یاد بگیر!</h1>
+
+            <p>
+                عبارت ریاضی خودت رو وارد کن و جواب رو
+                همراه با مراحل حل ببین.
+            </p>
+        </section>
+
+        <section class="calculator">
+
+            <label for="functionInput">
+                عبارت ریاضی خود را وارد کنید
+            </label>
+
+            <div class="input-box">
+                <input
+                    type="text"
+                    id="functionInput"
+                    placeholder="مثلاً x^3 + 5x^2 - 4x + 7"
+                    autocomplete="off"
+                >
+            </div>
+
+            <div class="hint">
+                مثال: x^3 + 5x^2 - 4x + 7
+            </div>
+
+            <div class="buttons">
+                <button id="solveButton" onclick="solveDerivative()">
+                    محاسبه مشتق
+                </button>
+
+                <button class="clear-button" onclick="clearAll()">
+                    پاک کردن
+                </button>
+            </div>
+
+            <div id="error" class="error"></div>
+
+        </section>
+
+        <section id="result" class="result" hidden>
+
+            <h2>نتیجه محاسبه</h2>
+
+            <div class="result-card">
+                <div class="result-label">تابع اولیه</div>
+                <div id="original" class="math"></div>
+            </div>
+
+            <div class="result-card answer-card">
+                <div class="result-label">مشتق نهایی</div>
+                <div id="derivative" class="math"></div>
+            </div>
+
+            <h2 class="steps-title">مراحل حل</h2>
+
+            <div id="steps"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Deriva © 2026 | ساخته شده برای یادگیری ریاضی</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
